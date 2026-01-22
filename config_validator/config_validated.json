@@ -1,0 +1,22 @@
+{
+  "app_name": "MyApp",
+  "version": "1.0.0",
+  "debug": true,
+  "server": {
+    "host": "localhost",
+    "port": 8080,
+    "timeout": 30,
+    "workers": 4
+  },
+  "database": {
+    "url": "postgresql://localhost/mydb",
+    "max_connections": 10,
+    "enable_logging": false,
+    "timeout": 30
+  },
+  "api_keys": {
+    "openai": "sk-test-key-123",
+    "stripe": "sk_live_key_456",
+    "aws": null
+  }
+}

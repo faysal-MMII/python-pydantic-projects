@@ -1,0 +1,13 @@
+name,email,age,salary,country,phone
+John Doe,john@example.com,25,50000,Nigeria,08012345678
+Jane Smith,invalid-email,30,75000,Ghana,+233201234567
+Bob Johnson,bob@test.com,seventeen,60000,Nigeria,0801234
+Alice Brown,alice@example.com,22,45000,Kenya,invalid-phone
+Charlie Wilson,,35,85000,Nigeria,08098765432
+David Lee,david@example.com,-5,70000,Ghana,0201234567
+Emma Davis,emma@test.com,40,not-a-number,Nigeria,08011111111
+Frank Miller,frank@example.com,150,55000,Kenya,0722123456
+Grace Taylor,grace@test.com,28,65000,Nigeria,08033333333
+Henry Moore,henry-at-test.com,32,80000,Ghana,0241234567
+Ivy Anderson,ivy@example.com,26,48000,Nigeria,08044444444
+Jack White,jack@test.com,29,,Nigeria,08055555555

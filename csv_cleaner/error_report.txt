@@ -1,0 +1,58 @@
+CSV DATA CLEANING ERROR REPORT
+======================================================================
+
+Row 2:
+  Name: Jane Smith
+  Email: invalid-email
+  Errors:
+    • email: value is not a valid email address: An email address must have an @-sign.
+
+Row 3:
+  Name: Bob Johnson
+  Email: bob@test.com
+  Errors:
+    • age: Input should be a valid integer, unable to parse string as an integer
+    • phone: Value error, Phone must be 10-13 digits
+
+Row 4:
+  Name: Alice Brown
+  Email: alice@example.com
+  Errors:
+    • phone: Value error, Phone must contain only digits
+
+Row 5:
+  Name: Charlie Wilson
+  Email: 
+  Errors:
+    • email: value is not a valid email address: An email address must have an @-sign.
+
+Row 6:
+  Name: David Lee
+  Email: david@example.com
+  Errors:
+    • age: Value error, Age must be at least 18
+
+Row 7:
+  Name: Emma Davis
+  Email: emma@test.com
+  Errors:
+    • salary: Input should be a valid number, unable to parse string as a number
+
+Row 8:
+  Name: Frank Miller
+  Email: frank@example.com
+  Errors:
+    • age: Value error, Age must be realistic (under 100)
+
+Row 10:
+  Name: Henry Moore
+  Email: henry-at-test.com
+  Errors:
+    • email: value is not a valid email address: An email address must have an @-sign.
+
+Row 12:
+  Name: Jack White
+  Email: jack@test.com
+  Errors:
+    • salary: Input should be a valid number, unable to parse string as a number
+
